@@ -480,9 +480,7 @@ img.logo-footer {
 
 
 
-/* ---- Fonts: Playfair Display headings, Open Sans body (with safe fallbacks) ---- */
+/* ---- Fonts: load over https; Open Sans body and small headings, Montserrat titles/nav (with safe fallbacks) ---- */
 body, p, li, a, input, textarea, select, button { font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; }
-h1, h2, h3, h4, h5, h6, .page-title, .title, .m_title {
-    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
-}
-.main-nav ul li a, .montserrat, .kl-font-alt { font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h3, h4, h5, h6 { font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1, h2, .page-title, .title, .m_title, .main-nav ul li a, .montserrat, .kl-font-alt { font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif; }
