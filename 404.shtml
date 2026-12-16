@@ -1,14 +1,5 @@
-<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<HTML><HEAD>
-<TITLE>404 Not Found</TITLE>
-</HEAD><BODY>
-
-<h1>Not Found (404)</h1>
-
-The requested URL
-<!--#echo var="REQUEST_URI" -->
-was not found on this server.
-<hr>
-
-<!--#echo var="HTTP_HOST" -->
-
+<!DOCTYPE html>
+<html lang="es-PR"><head><meta charset="utf-8"><title>Ebanistería Vicente | Página no encontrada</title></head><body>
+<h1>Página no encontrada</h1>
+<p><a href="/index.html">Volver a Inicio</a></p>
+</body></html>

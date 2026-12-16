@@ -1,16 +1,8 @@
-/* TEAM */
-	Title:    Kallyas Template
-	Author:   Hogash Studio
-	Site:     http://www.hogash.com
-	Twitter:  @hogash
-	Location: Europe
-
-/* THANKS */
-	Hogash Studio Team
-	
 /* SITE */
-	Last update: 09/05/2014
-	Standards:   HTML5, CSS3
-	CMS:         -
-	Language:    English (EN)
-	Components:  jQuery, Google Fonts, Modernizr
+	Ebanistería Vicente - Ebanistería y Remodelación de Interiores
+	Diseño Web: OjO Marketing Group
+	https://ojomg.com
+	Site:      https://ebanisteriavicente.com
+	Standards: HTML5, CSS3
+	Language:  Español (ES)
+	Components: jQuery, Google Fonts, Modernizr
